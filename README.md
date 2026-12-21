@@ -10,6 +10,7 @@ Senior Full-Stack & Applied AI Systems Engineer based in Hong Kong — building 
 - **BootPace (1,048 commits)** — Flutter football tracker + native Swift watchOS companion in TestFlight, verified with cross-language Swift/Dart parity invariants *(private repo)*.
 
 ### Featured Open Source
+- [`guarded-finance-agent-harness`](https://github.com/samuelchanx/guarded-finance-agent-harness) — Framework-free Python/FastAPI financial agent runtime & React 19 Trace UI: 3-tier deterministic permission gate (single-use HMAC-SHA256 confirmation tokens), double-entry SQLite WAL ledger, SHA-256 hash-chained audit log, OTLP-style redacted traces, 83 pytest tests, and a CI-gated 40/40 deterministic-mock eval suite (finance, idempotency, prompt-injection, validation bounds; 0 secret leaks).
 - [`philips-cam-control-hub`](https://github.com/samuelchanx/philips-cam-control-hub) — Self-hosted Wi-Fi camera & smart feeder hub built on a pure-Python reverse-engineered ThroughTek UDP P2P protocol, FastAPI `PipelineManager`, dog-gated recording, and policy-whitelisted hardware allowlist.
 - [`paseo-voice-context`](https://github.com/samuelchanx/paseo-voice-context) — Dynamic technical vocabulary biasing for local STT harvested from agent turns (zero LLM calls).
 - [`paseo-plugin-genui`](https://github.com/samuelchanx/paseo-plugin-genui) — Inline interactive charts, diagrams, maps, and forms for AI chat workflows.
